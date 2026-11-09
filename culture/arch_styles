@@ -40,7 +40,7 @@ Roof
 Extrados: outer curve of arch
 Intrados: inner curve of arch
 Blind arch: without opening, decorative purpose
-Semicircular arch: 
+Semicircular arch: intrados is semicircle
 
 #Dome
 Tholobate / Tambour: upright structure supporting dome
@@ -105,6 +105,17 @@ Pediment: triangular wall above horizontal structure
 - with sculpture
 Crepidoma: multi-step foundation (usually three)
 - Stylobate: top step of Crepidoma
+
+=temple
+Naos: inner chamber
+Opisthodomos: rear chamber, treasury
+Distyle: two columns in front
+Prostyle: row of columns in front
+Peripteral: row of columns around
+Dipteral: double row of columns around
+Hexastyle: 6 columns wide
+Octastyle: 8 columns wide
+Decastyle: 10 columns wide
 
 Monopteros: circular colonnade with roof
 Tholos: circular colonnade with walls and roof
