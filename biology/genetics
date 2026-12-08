@@ -430,7 +430,7 @@ Glutamine [-CH2-CH2-C=O-NH2]:
 Serine [-CH2-OH]:
 Glycine [-H]: can be synthetized from Serine or Threonine
 Alanine [-CH3]:
-Proline [COOH-(C4N)]:
+Proline [COOH-<C4N>]:
 Tyrosine [-CH2-{C6}-OH]: can be synthetized from Phenylalanine
 Cysteine [-CH2-SH]: can be synthetized from Methionine
 Arginine [-CH2-CH2-CH2-NH-C-NH2-NH2]: can be synthetized from Glutamine
@@ -452,11 +452,11 @@ Lysine [-CH2-CH2-CH2-CH2-NH3]:
 N-methyl-D-aspartic acid (NMDA): NMDA receptor agonist
 
 #Ascorbic acid / Vitamin C
-C4O-OH-OH=O-(CH-OH-CH2-OH)
+{C4O}(=O)(-OH)(-OH)-CH(OH)-CH2OH
 
 #Steroids
 Gonane: C6|C6\C6/C5
-Sterol: OH-C6|C6\C6/C5
+Sterol: OH-<C6>|<C6>\<C6>/<C5>
 Cholesterol: integrity of cell membrane
 - primarily produced in liver
 - in brain produced in astrocytes, myelin component
@@ -547,3 +547,7 @@ CRISPR: short repeated palindromic sequences interspaced with spacers, provide a
 - Spacer: bacteriophage DNA fragment, genetic memory
 - Cas9: enzyme, cuts spacer-matching sequence from DNA
 - Guide RNA (gRNA): guides Cas9, ~20 nucleotides
+
+Photocarcinogen: causes cancer when exposure is followed by illumination
+- UVA: creates reactive oxygen species (ROS) causing strand breaks
+- UVB: fuses pyrimidine bases forming cyclobutane pyrimidine dimers (CPDs) distorting helix

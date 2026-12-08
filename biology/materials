@@ -14,11 +14,11 @@ secondary macro: Ca, Mg, S
 micro: Fe, Zn, Cu, Mn, Mo, B, Cl, Ni
 
 #sugars/saccharides
-glucose C5O(-OH)4-CH2OH
+glucose <C5O>(-OH)4-CH2OH
 - source of energy, stored as polymer (starch/glycogen/cellulose/amylopectin), circulates in blood
-galactose C5O(-OH)4-CH2OH
+galactose <C5O>(-OH)4-CH2OH
 - converted to glucose
-fructose C4O(-OH)3(-CH2OH)2
+fructose <C4O>(-OH)3(-CH2OH)2
 - converted to glucose
 lactose = galactose + glucose
 maltose = glucose + glucose
@@ -86,7 +86,7 @@ urea (NH2)2C=O
 nicotinamide adenine dinucleotide (NAD+/NADH)
 - carries electrons between reactions
 - provides energy for 2.5 ATP
-pyruvate (CH3C=OCOOH)
+pyruvate (CH3-CO-COOH)
 - supplies energy
 - converted to acetyl coenzyme A
 adenosine triphosphate (ATP)

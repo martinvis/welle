@@ -176,21 +176,21 @@ production: Anthraquinone process
 antiseptic, bleaching
 
 Anthraquinone
-C6|C6=O=O|C6
+{C6}|<CCC(=O)CCC(=O)>|{C6}
 dioxoanthracene
 yellow crystalline solid
 
 Alizarin
-C6-OH-OH|C6=O=O|C6
+{C6}(-OH)2|<CCC(=O)CCC(=O)>|{C6}
 dihydroxyanthraquinone isomer
 red dye
 
 Indole
-C6|C5-NH
+{C6}|NH-CH=CH
 from isatin
 
 Isatin
-C6|C5=O=O-NH
+{C6}|NH-C(=O)-C(=O)
 from indigo
 
 Indigo
@@ -253,7 +253,7 @@ Vinyl chloride
 H2C=CHCl
 colorless gas, sweet odor, toxic, flammable
 precursor to PVC
-production: ClH2C=CH2Cl -> H2C=CHCl + HCl
+production: ClCH2-CH2Cl -> H2C=CHCl + HCl
 
 Trichloroethylene
 colorless liquid, sweet odor, toxic
@@ -312,7 +312,7 @@ ingestion can cause permanent blindness
 production: CO + H2 -> CH3-OH
 
 Ethanol
-CH2-CH2-OH
+CH3-CH2-OH
 colorless flammable liquid
 alcohol, recreational drug
 universal solvent, engine fuel
@@ -334,21 +334,21 @@ used in production of explosives, plastics, paints
 Lewisite: ClC=CAsCl2, chemical weapon, toxic and corrosive, geranium odor
 
 Xylene
-C6-CH3-CH3
+{C6}(-CH3)2
 annual production 50Mt
 from benzene
 colorless flammable liquid
 precursor to PET
 
 Styrene
-C6-CH=CH2
+{C6}-CH=CH2
 annual production 40Mt
 colorless liquid
 precursor to polystyrene
 from ethylbenzene
 
 Ethylbenzene
-C6-CH2-CH3
+{C6}-CH2-CH3
 colorless flammable liquid
 from benzene
 
@@ -387,7 +387,7 @@ Anthracene
 Pyrene
 - four fused benzene rings
 
-Ethanethiol / Ethyl mercaptan: CH3-CH-SH, distinct odor, colorless liquid, attracts turkey vultures
+Ethanethiol / Ethyl mercaptan: CH3-CH2-SH, distinct odor, colorless liquid, attracts turkey vultures
 - added to gas to notice leaks, released into mine ventilation to alert emergency
 Methanethiol / Methyl mercaptan (CH3SH): colorless flammable gas, putrid smell, component of bad breath and flatus
 Dimethyl sulfide (DMS): CH3-S-CH3, distinct odor (cabbage), colorless flammable liquid, low boiling point, component of bad breath and flatus

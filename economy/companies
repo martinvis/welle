@@ -55,14 +55,21 @@ construction: 10 T$
 austria: Billa
 france: Carrefour, Auchan
 germany: Aldi, Edeka (Netto), Metro, Penny, Rewe (Penny), Schwarz (Kaufland, Lidl), Norma
+spain: Mercadona
 netherlands: Ahold (Albert), SPAR
 swiss: Migros (Tegut)
 uk: Tesco
 usa: 7-Eleven, Costco, Kroger, Target, Walmart
+japan: Aeon
 
 #retail
 germany: Hornbach, Tengelmann (KiK, Obi)
 usa: Home Depot, Lowe's
+
+#department store
+spain: El Corte Inglés
+uk: Marks and Spencer
+usa: Macy's, Kohl's, Nordstrom
 
 #automobile
 china: BYD, Geely, Chery, central-state (Dongfeng, FAW, Changan), local-state (SAIC, BAIC), GWM
@@ -208,6 +215,7 @@ usa: Apple (iPhone), Dell, HP, Xerox, F5
 
 #conglomerate
 germany: Siemens
+spain: Mondragon (Eroski)
 india: Tata Group
 usa: General Electric, Honeywell
 vietnam: Vingroup
